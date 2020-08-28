@@ -1,4 +1,6 @@
 # [Overview](home)
 ### [Schedule](Schedule)	 
 
- [Reading Materials](Reading-Materials)	
+- [Week1](Week1-Sep-4th,-2020)
+
+### [Reading Materials](Reading-Materials)	
