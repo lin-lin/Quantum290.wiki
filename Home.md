@@ -1,1 +1,6 @@
-Welcome to the 2020To2021_290 wiki!
+# MATH 290
+
+### 🌟 Virtual quantum many-body seminar, 2020 Fall to 2021 Summer
+
+- **When:** 🕒 Fridays 10AM-12PM
+- **Where:** 💻 Zoom. Please send me an email to ask for the zoom id.
