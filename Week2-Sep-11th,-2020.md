@@ -1,5 +1,5 @@
 <div align="center">
-  <h3>Week 1</h3>
+  <h3>Week 2</h3>
   <h1>Computational Optimal Transport</h1>
   <strong>Jeffmin Lin</strong>
   <h1>Fast Matrix-Vector Multiplication Algorithms for Dense Kernel Matrices</h1>
