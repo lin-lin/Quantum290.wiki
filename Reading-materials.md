@@ -121,3 +121,13 @@
 > Chi-Fang Chen, Hsin-Yuan (Robert)Huang, Richard Kueng, Joel A. Tropp
 >
 > **Arxiv 2020**
+
+24. [Machine learning accurate exchange and correlation functionals of the electronic density](https://www.nature.com/articles/s41467-020-17265-7)
+> Sebastian Dick and Marivi Fernandez-Serra 
+> 
+> **Nature Communications (2020)**
+
+25. [Random circuit block-encoded matrix and a proposal of quantum LINPACK benchmark](https://arxiv.org/pdf/2006.04010.pdf)
+> Yulong Dong, Lin Lin
+>
+> **Arxiv 2020**
