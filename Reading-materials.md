@@ -131,3 +131,8 @@
 > Yulong Dong, Lin Lin
 >
 > **Arxiv 2020**
+
+26. [Continuous quantum error correction for evolution under time-dependent Hamiltonians](https://arxiv.org/pdf/2003.11248.pdf)
+> J. Atalaya, S. Zhang, M. Y. Niu, A. Babakhani, H. C. H. Chan, J. Epstein, K. B. Whaley
+>
+> **Arxiv 2020**
