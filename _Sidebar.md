@@ -5,5 +5,6 @@
 - [Week2](Week2-Sep-11th,-2020)
 - [Week3](Week3-Sep-18th,-2020)
 - [Week4](Week4-Sep-25th,-2020)
+- [Week5](Week5-Oct-2nd,-2020)
 
 ### [Reading Materials](Reading-Materials)	
