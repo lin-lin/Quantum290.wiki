@@ -10,7 +10,8 @@
 - [Week 7](Week7-Oct-16th,-2020)
 - [Week 8](Week8-Oct-23th,-2020)
 - [Week 9](Week9-Oct-30th,-2020)
-- [Week 10](Week10-Nov-6th,-2020)
-- [Week 12](Week12-Nov-20th,-2020)
+- [Week 10](Week10-Nov-3th,-2020)
+- [Week 11](Week11-Nov-20th,-2020)
+- [Week 12](Week12-Dec-4th,-2020)
 
 ### [Reading Materials](Reading-Materials)	
