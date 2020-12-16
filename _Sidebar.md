@@ -13,5 +13,7 @@
 - [Week 10](Week10-Nov-13th,-2020)
 - [Week 11](Week11-Nov-20th,-2020)
 - [Week 12](Week12-Dec-4th,-2020)
+- [Week 13](Week13-Dec-17th,-2020)
+- [Week 14](Week14-Dec-18th,-2020)
 
 ### [Reading Materials](Reading-Materials)	
