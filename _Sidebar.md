@@ -1,6 +1,9 @@
 # [Overview](home)
 ### [Schedule](Schedule)	 
 
+<details>
+<summary>2020 Fall Schedule</summary>
+
 - [Week 1](Week1-Sep-4th,-2020)
 - [Week 2](Week2-Sep-11th,-2020)
 - [Week 3](Week3-Sep-18th,-2020)
@@ -15,5 +18,7 @@
 - [Week 12](Week12-Dec-4th,-2020)
 - [Week 13](Week13-Dec-17th,-2020)
 - [Week 14](Week14-Dec-18th,-2020)
+
+</details>
 
 ### [Reading Materials](Reading-Materials)	
