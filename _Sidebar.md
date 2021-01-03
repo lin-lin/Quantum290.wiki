@@ -1,7 +1,7 @@
 # [Overview](home)
 ### [Schedule](Schedule)	 
 
-- [Week 1](Week1-Jan-8th,-2020)
+- [Week 1](Week1-Jan-8th,-2021)
 
 <details>
 <summary>2020 Fall Schedule</summary>
