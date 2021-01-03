@@ -6,6 +6,8 @@
 <details>
 <summary>2020 Fall Schedule</summary>
 
+### [Schedule](Schedule-2020Fall)	 
+
 - [Week 1](Week1-Sep-4th,-2020)
 - [Week 2](Week2-Sep-11th,-2020)
 - [Week 3](Week3-Sep-18th,-2020)
