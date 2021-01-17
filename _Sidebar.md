@@ -3,6 +3,7 @@
 
 - [Week 1](Week1-Jan-8th,-2021)
 - [Week 2](Week2-Jan-15th,-2021)
+- [Week 3](Week3-Jan-19th,-2021)
 
 <details>
 <summary>2020 Fall Schedule</summary>
