@@ -10,7 +10,7 @@
 - [Week 7](Week7-Feb-19th,-2021)
 - [Week 8](Week8-Feb-26th,-2021)
 - [Week 9](Week9-Mar-5th,-2021)
-- [Week 10](Week9-Mar-12th,-2021)
+- [Week 10](Week10-Mar-12th,-2021)
 
 <details>
 <summary>2020 Fall Schedule</summary>
