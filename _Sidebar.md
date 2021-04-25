@@ -17,6 +17,7 @@
 - [Week 14](Week14-Apr-9th,-2021)
 - [Week 15](Week15-Apr-16th,-2021)
 - [Week 16](Week16-Apr-21st,-2021)
+- [Week 17](Week17-Apr-30th,-2021)
 
 <details>
 <summary>2020 Fall Schedule</summary>
