@@ -1,5 +1,13 @@
 # [Overview](home)
-### [Schedule](Schedule)	 
+
+### [Schedule](Schedule)	
+- [Week 2](Week2-May-28th,-2021)
+- [Week 3](Week3-Jun-4th,-2021)
+
+
+<details>
+<summary>2021 Spring Schedule</summary>
+### [Schedule](Schedule-2020Fall)	 
 
 - [Week 1](Week1-Jan-8th,-2021)
 - [Week 2](Week2-Jan-15th,-2021)
@@ -18,6 +26,8 @@
 - [Week 15](Week15-Apr-16th,-2021)
 - [Week 16](Week16-Apr-21st,-2021)
 - [Week 17](Week17-Apr-30th,-2021)
+</details>
+
 
 <details>
 <summary>2020 Fall Schedule</summary>
