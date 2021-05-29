@@ -7,6 +7,7 @@
 
 <details>
 <summary>2021 Spring Schedule</summary>
+
 ### [Schedule](Schedule-2020Fall)	 
 
 - [Week 1](Week1-Jan-8th,-2021)
