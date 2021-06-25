@@ -5,6 +5,7 @@
 - [Week 3](Week3-Jun-4th,-2021)
 - [Week 4](Week4-Jun-11th,-2021)
 - [Week 5](Week5-Jun-25th,-2021)
+- [Week 6](Week6-Jul-2nd,-2021)
 
 <details>
 <summary>2021 Spring Schedule</summary>
