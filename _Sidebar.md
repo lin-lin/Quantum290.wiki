@@ -9,6 +9,7 @@
 - [Week 7](Week7-Jul-9th,-2021)
 - [Week 8](Week8-Jul-16th,-2021)
 - [Week 9](Week8-Jul-23rd,-2021)
+- [Week 10](Week-10-Jul-30th,-2021)
 
 <details>
 <summary>2021 Spring Schedule</summary>
