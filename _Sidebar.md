@@ -8,7 +8,7 @@
 - [Week 6](Week6-Jul-2nd,-2021)
 - [Week 7](Week7-Jul-9th,-2021)
 - [Week 8](Week8-Jul-16th,-2021)
-- [Week 9](Week8-Jul-23rd,-2021)
+- [Week 9](Week9-Jul-23rd,-2021)
 - [Week 10](Week-10-Jul-30th,-2021)
 
 <details>
