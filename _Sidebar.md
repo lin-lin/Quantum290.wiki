@@ -13,6 +13,7 @@
 - [Week 11](Week-11-Aug-6th,-2021)
 - [Week 12](Week-12-Aug-13th,-2021)
 - [Week 13](Week-13-Aug-20th,-2021)
+- [Week 14](Week-14-Aug-27th,-2021)
 
 <details>
 <summary>2021 Spring Schedule</summary>
