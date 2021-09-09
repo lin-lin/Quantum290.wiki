@@ -2,6 +2,7 @@
 
 ### [Schedule](Schedule)	
 - [Week 2](Week2-Sep-3rd,-2021)
+- [Week 3](Week3-Sep-10th,-2021)
 
 
 <details>
