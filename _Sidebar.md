@@ -6,6 +6,7 @@
 - [Week 4](Week4-Sep-17th,-2021)
 - [Week 5](Week5-Sep-24th,-2021)
 - [Week 6](Week6-Oct-1st,-2021)
+- [Week 7](Week7-Oct-8th,-2021)
 
 <details>
 <summary>2021 Summer Schedule</summary>
