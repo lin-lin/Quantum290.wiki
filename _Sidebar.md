@@ -9,6 +9,8 @@
 - [Week 7](Week7-Oct-8th,-2021)
 - [Week 8](Week8-Oct-15th,-2021)
 - [Week 9](Week9-Oct-22th,-2021)
+- [Week 10](Week10-Oct-29th,-2021)
+
 
 <details>
 <summary>2021 Summer Schedule</summary>
