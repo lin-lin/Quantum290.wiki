@@ -11,6 +11,8 @@
 - [Week 9](Week9-Oct-22th,-2021)
 - [Week 10](Week10-Oct-29th,-2021)
 - [Week 11](Week11-Nov-5th,-2021)
+- [Week 12](Week11-Nov-12th,-2021)
+- [Week 13](Week11-Nov-19th,-2021)
 
 
 <details>
