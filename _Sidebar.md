@@ -6,7 +6,9 @@
 
 <details>
 <summary>2021 Fall Schedule</summary>
-	
+
+
+### [Schedule](Schedule-2021Fall)	
 - [Week 2](Week2-Sep-3rd,-2021)
 - [Week 3](Week3-Sep-10th,-2021)
 - [Week 4](Week4-Sep-17th,-2021)
