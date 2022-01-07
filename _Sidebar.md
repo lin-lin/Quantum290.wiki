@@ -1,6 +1,12 @@
 # [Overview](home)
 
-### [Schedule](Schedule)	
+### [Schedule](Schedule)
+
+- [Week 1](Week1-Jan-14th,-2022)
+
+<details>
+<summary>2021 Fall Schedule</summary>
+	
 - [Week 2](Week2-Sep-3rd,-2021)
 - [Week 3](Week3-Sep-10th,-2021)
 - [Week 4](Week4-Sep-17th,-2021)
@@ -16,7 +22,7 @@
 - [Week 15](Week15-Dec-3rd,-2021)
 - [Week 16](Week16-Dec-10th,-2021)
 - [Week 17](Week17-Dec-16th,-2021)
-
+</details>
 
 <details>
 <summary>2021 Summer Schedule</summary>
