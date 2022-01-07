@@ -29,6 +29,8 @@
 <details>
 <summary>2021 Summer Schedule</summary>
 
+### [Schedule](Schedule-2021Summer)
+
 - [Week 2](Week2-May-28th,-2021)
 - [Week 3](Week3-Jun-4th,-2021)
 - [Week 4](Week4-Jun-11th,-2021)
